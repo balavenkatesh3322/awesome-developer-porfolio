@@ -2487,6 +2487,21 @@
     "featured": false
   },
   {
+    "id": 1900,
+    "name": "Shivam Mahajan",
+    "url": "https://shivammahajan.com/",
+    "role": "Software Developer",
+    "hostPlatform": "Custom Domain",
+    "category": "Frontend",
+    "tags": [
+      "Frontend",
+      "Astro"
+    ],
+    "initials": "SM",
+    "firstLetter": "S",
+    "featured": false
+  },
+  {
     "id": 1612,
     "name": "Shreya Saraswat",
     "url": "https://shreya-saraswat-portfolio.vercel.app",
