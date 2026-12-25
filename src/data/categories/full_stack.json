@@ -5909,5 +5909,19 @@
     "initials": "ZE",
     "firstLetter": "Z",
     "featured": false
-  }
+  },
+  {
+  "id": 1892,
+  "name": "Hitarth Rohra",
+  "url": "https://www.hitaarthh.com",
+  "role": "Software Engineer",
+  "hostPlatform": "Custom Domain",
+  "category": "Full Stack",
+  "tags": [
+    "Full Stack"
+  ],
+  "initials": "HR",
+  "firstLetter": "H",
+  "featured": false
+}
 ]
